@@ -17,6 +17,7 @@ A responsive personal portfolio website built with React and Tailwind CSS.
 
 All personal info (name, role, social links) lives in `src/data/profile.js`.
 Bio text and highlight stats are also in `src/data/profile.js` (`about` and `highlights`).
+Skills, levels, and tech stack badges are in `src/data/skills.js`.
 
 ## Roadmap
 
@@ -24,7 +25,7 @@ Bio text and highlight stats are also in `src/data/profile.js` (`about` and `hig
 - [x] Layout and dark/light mode
 - [x] Hero section
 - [x] About me
-- [ ] Skills and tech stack
+- [x] Skills and tech stack
 - [ ] Project showcase
 - [ ] Contact form
 - [ ] Deployment
