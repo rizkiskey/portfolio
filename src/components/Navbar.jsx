@@ -1,3 +1,4 @@
+import { profile } from "../data/profile";
 import { useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 
@@ -15,11 +16,17 @@ function Navbar({ theme, onToggleTheme }) {
 
   const closeMenu = () => setIsOpen(false);
 
+  // Split the name so everything after the first word gets the accent color
+  const [firstName, ...restName] = profile.name.split(" ");
+
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-slate-200 bg-white/80 backdrop-blur dark:border-slate-800 dark:bg-slate-950/80">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <a href="#home" className="text-lg font-bold tracking-tight">
-          Your<span className="text-indigo-500">Name</span>
+          {firstName}
+          {restName.length > 0 && (
+            <span className="text-indigo-500"> {restName.join(" ")}</span>
+          )}
         </a>
 
         {/* Desktop links */}
