@@ -13,11 +13,15 @@ A responsive personal portfolio website built with React and Tailwind CSS.
     npm install
     npm run dev
 
+## Customization
+
+All personal info (name, role, social links) lives in `src/data/profile.js`.
+
 ## Roadmap
 
 - [x] Project setup
 - [x] Layout and dark/light mode
-- [ ] Hero section
+- [x] Hero section
 - [ ] About me
 - [ ] Skills and tech stack
 - [ ] Project showcase

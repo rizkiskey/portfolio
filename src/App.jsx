@@ -1,9 +1,10 @@
 import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
 import Footer from "./components/Footer";
 import useTheme from "./hooks/useTheme";
 
 // Temporary placeholders, each one gets replaced by a real component in later steps
-const PLACEHOLDER_SECTIONS = ["home", "about", "skills", "projects", "contact"];
+const PLACEHOLDER_SECTIONS = ["about", "skills", "projects", "contact"];
 
 function App() {
   const { theme, toggleTheme } = useTheme();
@@ -13,6 +14,8 @@ function App() {
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
 
       <main>
+        <Hero />
+
         {PLACEHOLDER_SECTIONS.map((id) => (
           <section
             key={id}
