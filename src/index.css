@@ -1,1 +1,14 @@
 @import "tailwindcss";
+
+/* Enable class-based dark mode: the "dark" class is toggled on <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+  scroll-behavior: smooth;
+  /* Offset anchor scrolling so the sticky navbar doesn't cover section titles */
+  scroll-padding-top: 4rem;
+}
+
+body {
+  @apply bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100;
+}

@@ -1,8 +1,31 @@
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+import useTheme from "./hooks/useTheme";
+
+// Temporary placeholders, each one gets replaced by a real component in later steps
+const PLACEHOLDER_SECTIONS = ["home", "about", "skills", "projects", "contact"];
+
 function App() {
+  const { theme, toggleTheme } = useTheme();
+
   return (
-    <main className="flex min-h-screen items-center justify-center bg-slate-950 text-white">
-      <h1 className="text-4xl font-bold">Portfolio coming soon 🚀</h1>
-    </main>
+    <>
+      <Navbar theme={theme} onToggleTheme={toggleTheme} />
+
+      <main>
+        {PLACEHOLDER_SECTIONS.map((id) => (
+          <section
+            key={id}
+            id={id}
+            className="flex min-h-screen items-center justify-center"
+          >
+            <h2 className="text-3xl font-bold capitalize">{id} section</h2>
+          </section>
+        ))}
+      </main>
+
+      <Footer />
+    </>
   );
 }
 

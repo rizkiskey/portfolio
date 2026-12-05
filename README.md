@@ -16,7 +16,7 @@ A responsive personal portfolio website built with React and Tailwind CSS.
 ## Roadmap
 
 - [x] Project setup
-- [ ] Layout and dark/light mode
+- [x] Layout and dark/light mode
 - [ ] Hero section
 - [ ] About me
 - [ ] Skills and tech stack
