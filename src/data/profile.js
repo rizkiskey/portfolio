@@ -20,6 +20,9 @@ export const profile = {
     { value: "5+", label: "Technologies used" },
   ],
   email: "you@example.com",
+  // Formspree endpoint that receives the contact form submissions.
+  // Create a form at https://formspree.io and paste its URL here.
+  formEndpoint: "https://formspree.io/f/your-form-id",
   isAvailable: true, // Toggles the "Available for work" badge in the hero
   socials: {
     github: "https://github.com/your-username",
