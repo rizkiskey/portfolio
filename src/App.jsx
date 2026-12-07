@@ -12,9 +12,18 @@ function App() {
 
   return (
     <>
+      {/* Skip link: only visible when focused with the keyboard */}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-60 focus:rounded-lg focus:bg-indigo-600 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+      >
+        Skip to content
+      </a>
+
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
 
-      <main>
+      {/* tabIndex -1 lets the skip link move focus here */}
+      <main id="main-content" tabIndex={-1} className="outline-none">
         <Hero />
         <About />
         <Skills />
