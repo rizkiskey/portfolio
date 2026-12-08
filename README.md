@@ -34,4 +34,5 @@ set `formEndpoint` in `src/data/profile.js` to your form URL.
 - [x] Skills and tech stack
 - [x] Project showcase
 - [x] Contact form
+- [x] Polish (accessibility, SEO, animations)
 - [ ] Deployment
