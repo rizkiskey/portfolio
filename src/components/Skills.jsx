@@ -1,5 +1,6 @@
 import { LEVELS, skillGroups, techStack } from "../data/skills";
 import SectionHeading from "./SectionHeading";
+import Reveal from "./Reveal";
 
 // Three-segment bar that visualizes a skill level
 function LevelMeter({ level }) {
@@ -29,7 +30,7 @@ function LevelMeter({ level }) {
 function Skills() {
   return (
     <section id="skills" className="bg-slate-50 py-24 dark:bg-slate-900/50">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <Reveal className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading eyebrow="Skills" title="Skills and tech stack" />
 
         {/* Skill categories */}
@@ -69,7 +70,7 @@ function Skills() {
             ))}
           </ul>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }

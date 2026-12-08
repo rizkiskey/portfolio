@@ -1,6 +1,7 @@
 import { profile } from "../data/profile";
 import SectionHeading from "./SectionHeading";
 import { MailIcon } from "./icons";
+import Reveal from "./Reveal";
 
 function About() {
   // Initials used as a placeholder avatar until a real photo is added
@@ -13,7 +14,7 @@ function About() {
 
   return (
     <section id="about" className="py-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <Eeveal className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading eyebrow="About me" title="A little bit about myself" />
 
         <div className="grid items-start gap-12 lg:grid-cols-3">
@@ -70,7 +71,7 @@ function About() {
             </dl>
           </div>
         </div>
-      </div>
+      </Eeveal>
     </section>
   );
 }

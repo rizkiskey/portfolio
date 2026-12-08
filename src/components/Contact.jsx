@@ -2,6 +2,7 @@ import { useState } from "react";
 import { profile } from "../data/profile";
 import SectionHeading from "./SectionHeading";
 import { GithubIcon, LinkedinIcon, MailIcon } from "./icons";
+import Reveal from "./Reveal";
 
 // Possible states of the form submission
 const STATUS = {
@@ -48,7 +49,7 @@ function Contact() {
 
   return (
     <section id="contact" className="bg-slate-50 py-24 dark:bg-slate-900/50">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <Reveal className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading eyebrow="Contact" title="Let's work together" />
 
         <div className="grid gap-12 lg:grid-cols-5">
@@ -177,7 +178,7 @@ function Contact() {
             </div>
           </form>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }

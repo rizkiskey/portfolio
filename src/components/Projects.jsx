@@ -2,6 +2,7 @@ import { useState } from "react";
 import { projects } from "../data/projects";
 import SectionHeading from "./SectionHeading";
 import ProjectCard from "./ProjectCard";
+import Reveal from "./Reveal";
 
 const ALL = "All";
 
@@ -21,7 +22,7 @@ function Projects() {
 
   return (
     <section id="projects" className="py-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <Reveal className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading eyebrow="Projects" title="Things I've built" />
 
         {/* Filter buttons */}
@@ -56,7 +57,7 @@ function Projects() {
             <ProjectCard key={project.title} project={project} />
           ))}
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }
