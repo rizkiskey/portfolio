@@ -14,7 +14,7 @@ function About() {
 
   return (
     <section id="about" className="py-24">
-      <Eeveal className="mx-auto max-w-6xl px-4 sm:px-6">
+      <Reveal className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading eyebrow="About me" title="A little bit about myself" />
 
         <div className="grid items-start gap-12 lg:grid-cols-3">
@@ -71,7 +71,7 @@ function About() {
             </dl>
           </div>
         </div>
-      </Eeveal>
+      </Reveal>
     </section>
   );
 }
