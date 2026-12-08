@@ -2,6 +2,7 @@ import { useState } from "react";
 import { projects } from "../data/projects";
 import SectionHeading from "./SectionHeading";
 import ProjectCard from "./ProjectCard";
+import Reveal from "./Reveal";
 
 const ALL = "All";
 
@@ -21,7 +22,7 @@ function Projects() {
 
   return (
     <section id="projects" className="py-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <Reveal className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading eyebrow="Projects" title="Things I've built" />
 
         {/* Filter buttons */}
@@ -40,7 +41,7 @@ function Projects() {
                 aria-pressed={isActive}
                 className={`rounded-full border px-4 py-1.5 text-sm font-medium transition ${
                   isActive
-                    ? "border-indigo-500 bg-indigo-500 text-white"
+                    ? "border-indigo-600 bg-indigo-600 text-white"
                     : "border-slate-300 text-slate-600 hover:border-indigo-500 hover:text-indigo-500 dark:border-slate-700 dark:text-slate-300 dark:hover:border-indigo-400 dark:hover:text-indigo-400"
                 }`}
               >
@@ -56,7 +57,7 @@ function Projects() {
             <ProjectCard key={project.title} project={project} />
           ))}
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }
