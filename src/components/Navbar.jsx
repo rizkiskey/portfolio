@@ -1,5 +1,5 @@
 import { profile } from "../data/profile";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 
 // Each href matches a section id that will be added in the next steps
@@ -16,12 +16,27 @@ function Navbar({ theme, onToggleTheme }) {
 
   const closeMenu = () => setIsOpen(false);
 
+  // Let keyboard users close the mobile menu with Escape
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") setIsOpen(false);
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isOpen]);
+
   // Split the name so everything after the first word gets the accent color
   const [firstName, ...restName] = profile.name.split(" ");
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-slate-200 bg-white/80 backdrop-blur dark:border-slate-800 dark:bg-slate-950/80">
-      <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+      <nav
+        aria-label="Main"
+        className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6"
+      >
         <a href="#home" className="text-lg font-bold tracking-tight">
           {firstName}
           {restName.length > 0 && (
